@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkgabrielepepone_github_io=globalThis.webpackChunkgabrielepepone_github_io||[]).push([[947],{6600(e){e.exports=JSON.parse('{"authors":[{"name":"Gabriele Pepe","title":"Creatore","url":"https://github.com/gabrielepepe","imageURL":"https://github.com/gabrielepepe.png","key":"gabriele","page":null,"count":1}]}')}}]);

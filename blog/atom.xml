@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://GabrieleGepone.github.io/blog</id>
+    <title>Gabriele Pepe Blog</title>
+    <updated>2025-01-17T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://GabrieleGepone.github.io/blog"/>
+    <subtitle>Gabriele Pepe Blog</subtitle>
+    <icon>https://GabrieleGepone.github.io/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Primo post]]></title>
+        <id>https://GabrieleGepone.github.io/blog/first-post</id>
+        <link href="https://GabrieleGepone.github.io/blog/first-post"/>
+        <updated>2025-01-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ciao! Il primo post di questo blog. Non ho mai fatto una cosa del genere e spero di non abbandonarla come tutte le altre cose che faccio. Quì anche se non mi vede praticamente nessuno voglio scrivere un po di cose, anche quelle più personali. L'idea è nata per caso, senza un vero scopo, ma ora sta diventando un piccolo archivio della mia mente, voglio scrivere tantissime cose qui, non voglio fermarmi; poi chissà, magari le leggerà qualcuno.]]></summary>
+        <content type="html"><![CDATA[<p>Ciao! Il primo post di questo blog. Non ho mai fatto una cosa del genere e spero di non abbandonarla come tutte le altre cose che faccio. Quì anche se non mi vede praticamente nessuno voglio scrivere un po di cose, anche quelle più personali. L'idea è nata per caso, senza un vero scopo, ma ora sta diventando un piccolo archivio della mia mente, voglio scrivere tantissime cose qui, non voglio fermarmi; poi chissà, magari le leggerà qualcuno.</p>]]></content>
+        <author>
+            <name>Gabriele Pepe</name>
+            <uri>https://github.com/gabrielepepe</uri>
+        </author>
+        <category label="Generale" term="Generale"/>
+    </entry>
+</feed>

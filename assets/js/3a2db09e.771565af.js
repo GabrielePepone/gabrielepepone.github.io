@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkgabrielepepone_github_io=globalThis.webpackChunkgabrielepepone_github_io||[]).push([[121],{8070(e){e.exports=JSON.parse('{"tags":[{"label":"Generale","permalink":"/blog/tags/generale","description":"Argomento generale, nulla di troppo indirizzato","count":1}]}')}}]);

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Gabriele Pepe Blog</title>
+        <link>https://GabrieleGepone.github.io/blog</link>
+        <description>Gabriele Pepe Blog</description>
+        <lastBuildDate>Fri, 17 Jan 2025 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>it</language>
+        <item>
+            <title><![CDATA[Primo post]]></title>
+            <link>https://GabrieleGepone.github.io/blog/first-post</link>
+            <guid>https://GabrieleGepone.github.io/blog/first-post</guid>
+            <pubDate>Fri, 17 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[Ciao! Il primo post di questo blog. Non ho mai fatto una cosa del genere e spero di non abbandonarla come tutte le altre cose che faccio. Quì anche se non mi vede praticamente nessuno voglio scrivere un po di cose, anche quelle più personali. L'idea è nata per caso, senza un vero scopo, ma ora sta diventando un piccolo archivio della mia mente, voglio scrivere tantissime cose qui, non voglio fermarmi; poi chissà, magari le leggerà qualcuno.]]></description>
+            <content:encoded><![CDATA[<p>Ciao! Il primo post di questo blog. Non ho mai fatto una cosa del genere e spero di non abbandonarla come tutte le altre cose che faccio. Quì anche se non mi vede praticamente nessuno voglio scrivere un po di cose, anche quelle più personali. L'idea è nata per caso, senza un vero scopo, ma ora sta diventando un piccolo archivio della mia mente, voglio scrivere tantissime cose qui, non voglio fermarmi; poi chissà, magari le leggerà qualcuno.</p>]]></content:encoded>
+            <category>Generale</category>
+        </item>
+    </channel>
+</rss>
